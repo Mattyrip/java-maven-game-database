@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="java1_2023_vyp0007.archon.GameSelectionController">
+   <children>
+      <TableView fx:id="playersTableView" layoutX="13.0" layoutY="86.0" prefHeight="299.0" prefWidth="159.0">
+        <columns>
+          <TableColumn fx:id="playerNameColumn" minWidth="61.5999755859375" prefWidth="76.800048828125" text="player" />
+          <TableColumn fx:id="playerWinsColumn" minWidth="40.0" prefWidth="-1.0" text="win." />
+            <TableColumn fx:id="playerLossesColumn" minWidth="40.0" prefWidth="-1.0" text="los." />
+        </columns>
+      </TableView>
+      <TextField fx:id="newLeagueTextField" layoutX="14.0" layoutY="14.0" promptText="new league" />
+      <Button layoutX="189.0" layoutY="14.0" mnemonicParsing="false" onAction="#newLeagueButtonPress" text="add" />
+      <ComboBox fx:id="lightPlayerCombobox" editable="true" layoutX="189.0" layoutY="175.0" prefWidth="150.0" style="-fx-background-color: yellow;" />
+      <ComboBox fx:id="darkPlayerCombobox" editable="true" layoutX="435.0" layoutY="175.0" prefWidth="150.0" style="-fx-background-color: purple;" />
+      <Label layoutX="371.0" layoutY="170.0" text="VS">
+         <font>
+            <Font name="System Bold" size="25.0" />
+         </font>
+      </Label>
+      <Button layoutX="333.0" layoutY="214.0" mnemonicParsing="false" onAction="#startGameButtonPress" prefHeight="44.0" prefWidth="106.0" text="START GAME">
+         <font>
+            <Font name="System Bold" size="11.0" />
+         </font>
+      </Button>
+      <ComboBox fx:id="leaguesCombobox" layoutX="13.0" layoutY="46.0" onAction="#leagueSelected" prefWidth="150.0" />
+   </children>
+</AnchorPane>

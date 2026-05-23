@@ -1,0 +1,1277 @@
+2025-03-11T21:27:27,305 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2033332e Moving to 2, 2
+2025-03-11T21:27:27,461 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2033332e Moving to 2, 3
+2025-03-11T21:27:27,623 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2033332e Moving to 2, 4
+2025-05-15T16:40:50,021 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4b660092 Moving to 0, 2
+2025-05-15T16:40:50,170 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4b660092 Moving to 0, 3
+2025-05-15T16:40:50,361 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4b660092 Moving to 0, 4
+2025-05-15T16:40:50,550 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4b660092 Moving to 0, 5
+2025-05-15T16:40:54,978 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3649cb07 Moving to 1, 6
+2025-05-15T16:40:55,148 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3649cb07 Moving to 1, 5
+2025-05-15T16:40:55,318 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3649cb07 Moving to 1, 4
+2025-05-15T16:41:00,406 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@7b9e4249 Moving to 8, 2
+2025-05-15T16:41:00,627 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@7b9e4249 Moving to 8, 3
+2025-05-15T16:41:01,064 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@7b9e4249 Moving to 8, 4
+2025-05-15T16:41:11,463 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@18b764ff Moving to 4, 8
+2025-05-15T16:41:16,873 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@64c1ac11 Moving to 4, 0
+2025-05-15T16:42:37,039 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@5020a8dd Moving to 1, 2
+2025-05-15T16:42:37,211 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@5020a8dd Moving to 1, 3
+2025-05-15T16:42:37,421 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@5020a8dd Moving to 1, 4
+2025-05-15T17:21:20,618 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@44dd71c0 Moving to 1, 2
+2025-05-15T17:21:20,750 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@44dd71c0 Moving to 1, 3
+2025-05-15T17:21:20,977 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@44dd71c0 Moving to 1, 4
+2025-05-15T17:21:24,179 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3071f3c2 Moving to 1, 6
+2025-05-15T17:21:24,323 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3071f3c2 Moving to 1, 5
+2025-05-15T17:21:24,487 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3071f3c2 Moving to 1, 4
+2025-05-22T21:43:41,675 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3fb2ae2a Moving to 1, 2
+2025-05-22T21:43:41,833 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3fb2ae2a Moving to 1, 3
+2025-05-22T21:43:41,994 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3fb2ae2a Moving to 1, 4
+2025-05-22T21:43:44,278 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f45d5f6 Moving to 1, 6
+2025-05-22T21:43:44,366 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f45d5f6 Moving to 1, 5
+2025-05-22T21:43:44,552 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f45d5f6 Moving to 1, 4
+2025-05-22T21:43:55,499 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@15ea51d8 Moving to 4, 2
+2025-05-22T21:43:56,185 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@15ea51d8 Moving to 3, 2
+2025-05-22T21:43:59,590 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@158cb6b Moving to 4, 8
+2025-05-22T21:44:04,963 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@ac4bed7 Moving to 8, 0
+2025-05-22T21:44:05,517 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@ac4bed7 Moving to 7, 0
+2025-05-22T21:44:07,917 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@6779d463 Moving to 8, 6
+2025-05-22T21:44:08,451 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@6779d463 Moving to 8, 5
+2025-05-22T21:44:09,018 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@6779d463 Moving to 8, 4
+2025-05-22T21:44:18,080 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@d1dd554 Moving to 1, 1
+2025-05-22T21:44:20,355 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f45d5f6 Moving to 0, 4
+2025-05-22T21:44:25,803 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@14117ada Moving to 2, 1
+2025-05-22T21:44:28,357 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@52088e68 Moving to 5, 6
+2025-05-22T21:44:28,550 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@52088e68 Moving to 5, 5
+2025-05-22T21:44:28,950 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@52088e68 Moving to 5, 4
+2025-05-22T21:44:32,452 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@15ea51d8 Moving to 3, 1
+2025-05-22T21:44:37,791 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@52088e68 Moving to 4, 4
+2025-05-22T21:44:42,868 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 0, 6
+2025-05-22T21:44:43,236 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 0, 5
+2025-05-22T21:44:43,984 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 1, 5
+2025-05-22T21:44:45,344 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 2, 5
+2025-05-22T21:44:49,190 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 2, 4
+2025-05-22T21:44:49,687 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 2, 3
+2025-05-22T21:44:51,912 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 3, 3
+2025-05-22T21:44:52,387 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 4, 3
+2025-05-22T21:44:56,792 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 4, 2
+2025-05-22T21:44:57,217 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 4, 1
+2025-05-22T21:44:57,746 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@33d35586 Moving to 4, 0
+2025-05-22T22:03:42,105 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@34df429 Moving to 1, 2
+2025-05-22T22:03:42,256 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@34df429 Moving to 1, 3
+2025-05-22T22:03:42,419 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@34df429 Moving to 1, 4
+2025-05-22T22:03:43,723 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@16d1411a Moving to 1, 6
+2025-05-22T22:03:43,896 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@16d1411a Moving to 1, 5
+2025-05-22T22:03:44,057 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@16d1411a Moving to 1, 4
+2025-05-22T22:08:29,630 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@65ade6b7 Moving to 0, 2
+2025-05-22T22:08:29,823 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@65ade6b7 Moving to 0, 3
+2025-05-22T22:08:30,108 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@65ade6b7 Moving to 0, 4
+2025-05-23T11:14:32,540 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7cf6a04f Moving to 1, 2
+2025-05-23T11:14:32,712 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7cf6a04f Moving to 1, 3
+2025-05-23T11:14:32,856 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7cf6a04f Moving to 1, 4
+2025-05-23T11:14:34,644 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@1d1a3335 Moving to 1, 6
+2025-05-23T11:14:34,820 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@1d1a3335 Moving to 1, 5
+2025-05-23T11:14:34,992 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@1d1a3335 Moving to 1, 4
+2025-05-24T13:12:02,503 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@57788723 Moving to 3, 2
+2025-05-24T13:12:02,667 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@57788723 Moving to 3, 3
+2025-05-24T13:12:02,829 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@57788723 Moving to 3, 4
+2025-05-24T13:12:09,990 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@645aef25 Moving to 2, 6
+2025-05-24T13:12:10,162 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@645aef25 Moving to 2, 5
+2025-05-24T13:12:10,377 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@645aef25 Moving to 2, 4
+2025-05-24T13:15:11,707 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@39042adf Moving to 2, 2
+2025-05-24T13:15:11,885 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@39042adf Moving to 2, 3
+2025-05-24T13:15:12,200 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@39042adf Moving to 2, 4
+2025-05-24T13:15:14,280 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7c43a105 Moving to 1, 6
+2025-05-24T13:15:14,633 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7c43a105 Moving to 1, 5
+2025-05-24T13:15:14,952 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7c43a105 Moving to 1, 4
+2025-05-24T13:17:21,440 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@5230e1aa Moving to 2, 2
+2025-05-24T13:17:21,603 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@5230e1aa Moving to 2, 3
+2025-05-24T13:17:21,747 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@5230e1aa Moving to 2, 4
+2025-05-24T13:17:23,770 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@280eefdc Moving to 4, 6
+2025-05-24T13:17:23,923 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@280eefdc Moving to 4, 5
+2025-05-24T13:17:24,074 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@280eefdc Moving to 4, 4
+2025-05-24T13:29:37,850 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@472270b8 Moving to 1, 2
+2025-05-24T13:29:38,017 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@472270b8 Moving to 1, 3
+2025-05-24T13:29:38,168 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@472270b8 Moving to 1, 4
+2025-05-24T13:29:39,861 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@6e5cc642 Moving to 2, 6
+2025-05-24T13:29:40,025 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@6e5cc642 Moving to 2, 5
+2025-05-24T13:29:40,176 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@6e5cc642 Moving to 2, 4
+2025-05-24T13:31:44,509 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3d38b0db Moving to 2, 2
+2025-05-24T13:31:44,678 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3d38b0db Moving to 2, 3
+2025-05-24T13:31:44,824 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3d38b0db Moving to 2, 4
+2025-05-24T13:45:59,765 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2c56698c Moving to 1, 2
+2025-05-24T13:45:59,930 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2c56698c Moving to 1, 3
+2025-05-24T13:46:00,252 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2c56698c Moving to 1, 4
+2025-05-24T13:46:01,516 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7145032d Moving to 2, 6
+2025-05-24T13:46:01,674 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7145032d Moving to 2, 5
+2025-05-24T13:46:01,848 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7145032d Moving to 2, 4
+2025-05-24T14:15:03,275 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T14:15:03,277 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T14:15:03,277 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T14:19:29,681 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T14:19:29,682 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T14:19:29,682 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T14:23:24,324 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T14:23:24,325 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T14:23:24,325 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T14:23:24,363 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T14:23:24,364 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T14:23:24,365 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T14:23:24,366 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T14:23:24,366 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T14:23:24,366 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T14:23:24,366 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T17:52:33,560 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T17:52:33,561 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T17:52:33,561 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T17:52:33,608 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T17:52:33,608 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T17:52:33,610 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T17:53:00,883 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T17:53:00,884 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T17:53:01,503 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T17:53:01,504 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T17:53:01,505 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T17:53:01,505 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T17:53:01,505 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T17:53:01,505 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T17:53:01,505 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T17:53:01,505 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T17:53:01,505 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T17:53:01,690 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T17:53:01,691 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T17:53:01,842 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T17:53:01,842 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T17:53:01,842 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T17:53:01,842 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T17:53:01,842 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T17:53:01,843 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T17:53:01,844 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T17:53:17,588 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T17:53:17,589 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T17:53:17,589 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T17:53:17,626 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T17:53:17,626 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T17:53:17,626 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T17:53:17,626 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T17:53:17,627 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T17:53:17,627 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T17:53:17,627 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T17:53:17,627 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T17:53:17,628 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T17:54:09,524 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@26111c40 Moving to 2, 2
+2025-05-24T17:54:09,696 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@26111c40 Moving to 2, 3
+2025-05-24T17:54:09,860 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@26111c40 Moving to 2, 4
+2025-05-24T17:54:11,456 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@57bd2340 Moving to 1, 6
+2025-05-24T17:54:11,639 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@57bd2340 Moving to 1, 5
+2025-05-24T17:54:11,800 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@57bd2340 Moving to 1, 4
+2025-05-24T17:54:14,583 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@72a34072 Moving to 4, 2
+2025-05-24T17:54:14,756 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@72a34072 Moving to 4, 3
+2025-05-24T17:54:14,919 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@72a34072 Moving to 4, 4
+2025-05-24T17:54:33,778 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":4,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"}],"activeTeam":"DARK","id":"31725671-b4c8-46be-9312-439a39f6a94f"}
+2025-05-24T17:54:33,779 [JavaFX Application Thread] INFO : id: 31725671-b4c8-46be-9312-439a39f6a94f
+2025-05-24T17:54:33,779 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T17:54:33,817 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T17:54:33,817 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T17:54:33,817 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T17:54:33,817 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T17:54:33,818 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T17:54:33,818 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,4
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T17:54:33,819 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T17:57:05,416 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":4,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"}],"activeTeam":"LIGHT","id":"2645103e-474f-4e93-bf09-164e8f5675aa"}
+2025-05-24T17:57:05,418 [JavaFX Application Thread] INFO : id: 2645103e-474f-4e93-bf09-164e8f5675aa
+2025-05-24T17:57:05,418 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T17:57:05,456 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T17:57:05,457 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T17:57:05,458 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T17:57:09,748 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2a44a998 Moving to 0, 4
+2025-05-24T17:57:12,747 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@642a0128 Moving to 3, 4
+2025-05-24T17:57:13,104 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@642a0128 Moving to 4, 4
+2025-05-24T17:57:14,124 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@642a0128 Moving to 5, 4
+2025-05-24T17:57:17,076 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@27aa647e Moving to 4, 0
+2025-05-24T17:57:22,209 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@32a0fe2a Moving to 3, 2
+2025-05-24T17:57:22,434 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@32a0fe2a Moving to 3, 3
+2025-05-24T17:57:22,953 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@32a0fe2a Moving to 3, 4
+2025-05-24T17:57:26,857 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@32a0fe2a Moving to 4, 4
+2025-05-24T17:57:32,251 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4d540052 Moving to 8, 2
+2025-05-24T17:57:32,906 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4d540052 Moving to 8, 3
+2025-05-24T17:57:33,425 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4d540052 Moving to 8, 4
+2025-05-24T17:57:35,851 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7035a4f1 Moving to 4, 6
+2025-05-24T17:57:36,243 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7035a4f1 Moving to 3, 6
+2025-05-24T17:57:40,375 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@32a0fe2a Moving to 4, 5
+2025-05-24T17:57:40,742 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@32a0fe2a Moving to 4, 6
+2025-05-24T17:57:41,076 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@32a0fe2a Moving to 4, 7
+2025-05-24T17:57:43,875 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7a8bc070 Moving to 5, 2
+2025-05-24T17:57:44,240 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7a8bc070 Moving to 5, 3
+2025-05-24T17:57:44,733 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7a8bc070 Moving to 4, 3
+2025-05-24T17:57:50,263 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@32a0fe2a Moving to 4, 8
+2025-05-24T17:58:00,309 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7a8bc070 Moving to 4, 4
+2025-05-24T18:13:28,422 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@5aaa80b5 Moving to 2, 2
+2025-05-24T18:13:28,589 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@5aaa80b5 Moving to 2, 3
+2025-05-24T18:13:28,741 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@5aaa80b5 Moving to 2, 4
+2025-05-24T18:13:30,303 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@24def38a Moving to 3, 6
+2025-05-24T18:13:30,486 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@24def38a Moving to 3, 5
+2025-05-24T18:13:30,671 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@24def38a Moving to 3, 4
+2025-05-24T18:13:34,777 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:34,777 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:34,778 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:34,779 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:34,779 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:34,779 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:34,779 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:34,779 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:34,779 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:34,779 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:34,779 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:35,332 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:35,333 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:35,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:35,722 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:36,061 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:36,061 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:36,061 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:36,061 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:36,061 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:36,061 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:36,061 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:36,062 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:36,255 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:36,256 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:36,425 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:36,426 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:36,426 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:36,426 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:36,426 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:36,426 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:36,426 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:36,426 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:36,426 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:36,426 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:36,588 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:36,588 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:36,588 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:36,588 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:36,588 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:36,588 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:36,589 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:36,807 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:36,808 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:36,986 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:36,987 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:36,988 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:36,988 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:37,154 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:37,154 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:37,154 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:37,154 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:37,154 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:37,154 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:37,154 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:37,154 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:37,154 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:37,155 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:37,317 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:37,318 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:37,318 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:37,318 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:37,318 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:37,318 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:37,478 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:37,479 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:37,480 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:37,480 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:37,480 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:37,657 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:37,658 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:37,833 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:37,834 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:38,014 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:38,248 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:38,474 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:38,720 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:38,720 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:38,720 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:38,721 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:39,108 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:39,109 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:39,538 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:39,539 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:39,539 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:39,901 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:40,309 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:40,686 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:40,687 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:40,687 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:40,687 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:40,687 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:40,687 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:41,106 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:41,472 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:42,182 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:42,183 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"a766005e-a959-43b3-9b0e-785e39827b9b"}
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : id: a766005e-a959-43b3-9b0e-785e39827b9b
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:13:42,473 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:29:50,248 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2f555570 Moving to 2, 2
+2025-05-24T18:29:50,423 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2f555570 Moving to 2, 3
+2025-05-24T18:29:50,591 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2f555570 Moving to 2, 4
+2025-05-24T18:30:16,379 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"}],"activeTeam":"DARK","id":"944219b4-6adf-4f5a-b651-32d913f2f9fd"}
+2025-05-24T18:30:16,381 [JavaFX Application Thread] INFO : id: 944219b4-6adf-4f5a-b651-32d913f2f9fd
+2025-05-24T18:30:16,381 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T18:30:16,423 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:30:16,423 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:30:16,423 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:30:16,423 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:30:16,423 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:30:16,423 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:30:16,423 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:30:16,424 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:30:16,426 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:30:16,426 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:30:16,426 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:30:16,427 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T18:30:16,427 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:30:16,427 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:30:16,427 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:30:16,427 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:30:16,427 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:30:16,427 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:39:25,154 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"}],"activeTeam":"DARK","id":"944219b4-6adf-4f5a-b651-32d913f2f9fd"}
+2025-05-24T18:39:25,156 [JavaFX Application Thread] INFO : id: 944219b4-6adf-4f5a-b651-32d913f2f9fd
+2025-05-24T18:39:25,156 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T18:39:25,198 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:39:25,199 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:39:25,199 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:39:25,200 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:39:35,451 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2a196a96 Moving to 2, 6
+2025-05-24T18:39:36,022 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2a196a96 Moving to 2, 5
+2025-05-24T18:39:36,965 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2a196a96 Moving to 1, 5
+2025-05-24T18:39:44,364 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@387591a9 Moving to 3, 2
+2025-05-24T18:39:44,762 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@387591a9 Moving to 3, 3
+2025-05-24T18:39:45,199 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@387591a9 Moving to 3, 4
+2025-05-24T18:43:54,166 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"}],"activeTeam":"DARK","id":"944219b4-6adf-4f5a-b651-32d913f2f9fd"}
+2025-05-24T18:43:54,167 [JavaFX Application Thread] INFO : id: 944219b4-6adf-4f5a-b651-32d913f2f9fd
+2025-05-24T18:43:54,168 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T18:43:54,208 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:43:54,208 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:43:54,210 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:43:54,211 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:43:54,211 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:43:54,211 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:43:54,211 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:43:54,211 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:43:58,913 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3ad6b39e Moving to 3, 6
+2025-05-24T18:43:59,309 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3ad6b39e Moving to 3, 5
+2025-05-24T18:43:59,635 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3ad6b39e Moving to 3, 4
+2025-05-24T18:44:09,264 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7a3477b3 Moving to 5, 2
+2025-05-24T18:44:09,801 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7a3477b3 Moving to 5, 3
+2025-05-24T18:44:10,325 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7a3477b3 Moving to 6, 3
+2025-05-24T18:44:24,424 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":3,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":4,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"}],"activeTeam":"DARK","id":"944219b4-6adf-4f5a-b651-32d913f2f9fd"}
+2025-05-24T18:44:24,426 [JavaFX Application Thread] INFO : id: 944219b4-6adf-4f5a-b651-32d913f2f9fd
+2025-05-24T18:44:24,426 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T18:44:24,466 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:44:24,470 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:44:24,471 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:44:24,471 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,4
+2025-05-24T18:44:24,471 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:44:24,471 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,3
+2025-05-24T18:44:24,471 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,4
+2025-05-24T18:44:24,472 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:44:45,148 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"944219b4-6adf-4f5a-b651-32d913f2f9fd"}
+2025-05-24T18:44:45,149 [JavaFX Application Thread] INFO : id: 944219b4-6adf-4f5a-b651-32d913f2f9fd
+2025-05-24T18:44:45,150 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:44:45,187 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:44:45,188 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:44:45,189 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:44:45,190 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:44:45,190 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:44:45,190 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:51:53,753 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"}],"activeTeam":"LIGHT","id":"944219b4-6adf-4f5a-b651-32d913f2f9fd"}
+2025-05-24T18:51:53,754 [JavaFX Application Thread] INFO : id: 944219b4-6adf-4f5a-b651-32d913f2f9fd
+2025-05-24T18:51:53,754 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T18:51:53,796 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T18:51:53,796 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T18:51:53,796 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T18:51:53,797 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T18:51:53,797 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T18:51:53,797 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T18:51:53,798 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T18:51:53,798 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T18:51:53,798 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T18:51:53,798 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T18:51:53,798 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T18:51:53,798 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,1
+2025-05-24T18:51:53,798 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T18:51:53,799 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T18:51:53,799 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T18:51:53,799 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T18:51:53,799 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T18:51:53,799 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T18:52:00,355 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@549bc2af Moving to 1, 2
+2025-05-24T18:52:00,700 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@549bc2af Moving to 1, 3
+2025-05-24T18:52:01,034 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@549bc2af Moving to 1, 4
+2025-05-24T18:52:06,325 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@549bc2af Moving to 0, 4
+2025-05-24T18:52:08,236 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@30d4f8c5 Moving to 4, 6
+2025-05-24T18:52:08,568 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@30d4f8c5 Moving to 3, 6
+2025-05-24T18:52:10,336 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@44a0be64 Moving to 4, 0
+2025-05-24T18:52:14,025 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@364ff302 Moving to 8, 2
+2025-05-24T18:52:14,232 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@364ff302 Moving to 8, 3
+2025-05-24T18:52:14,398 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@364ff302 Moving to 8, 4
+2025-05-24T18:52:17,726 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4dfc1a07 Moving to 3, 2
+2025-05-24T18:52:17,910 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4dfc1a07 Moving to 3, 3
+2025-05-24T18:52:18,079 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4dfc1a07 Moving to 3, 4
+2025-05-24T18:52:20,949 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4dfc1a07 Moving to 4, 4
+2025-05-24T18:52:21,560 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4dfc1a07 Moving to 4, 5
+2025-05-24T18:52:21,733 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4dfc1a07 Moving to 4, 6
+2025-05-24T18:52:25,687 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4dfc1a07 Moving to 4, 7
+2025-05-24T18:52:25,853 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4dfc1a07 Moving to 4, 8
+2025-05-24T18:52:29,947 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@28047fa8 Moving to 2, 2
+2025-05-24T18:52:30,603 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@28047fa8 Moving to 2, 3
+2025-05-24T18:52:31,126 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@28047fa8 Moving to 3, 3
+2025-05-24T18:52:33,698 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@28047fa8 Moving to 3, 4
+2025-05-24T18:52:34,062 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@28047fa8 Moving to 4, 4
+2025-05-24T18:57:38,605 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@3301aa6a Moving to 0, 6
+2025-05-24T18:57:38,774 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@3301aa6a Moving to 0, 5
+2025-05-24T18:57:38,966 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@3301aa6a Moving to 0, 4
+2025-05-24T18:57:41,150 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7035a4f1 Moving to 4, 2
+2025-05-24T18:57:41,528 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7035a4f1 Moving to 3, 2
+2025-05-24T18:57:43,992 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7a8bc070 Moving to 4, 8
+2025-05-24T18:57:48,929 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@17b019e3 Moving to 3, 6
+2025-05-24T18:57:49,110 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@17b019e3 Moving to 3, 5
+2025-05-24T18:57:49,270 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@17b019e3 Moving to 3, 4
+2025-05-24T18:57:52,702 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3ff7d8a3 Moving to 3, 0
+2025-05-24T18:57:53,047 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3ff7d8a3 Moving to 4, 0
+2025-05-24T18:57:57,533 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4d1c99fe Moving to 8, 6
+2025-05-24T18:57:57,875 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4d1c99fe Moving to 8, 5
+2025-05-24T18:57:58,870 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@4d1c99fe Moving to 8, 4
+2025-05-24T18:58:01,661 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3ff7d8a3 Moving to 4, 1
+2025-05-24T18:58:01,842 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3ff7d8a3 Moving to 4, 2
+2025-05-24T18:58:02,026 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@3ff7d8a3 Moving to 4, 3
+2025-05-24T18:58:05,361 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@17b019e3 Moving to 3, 3
+2025-05-24T18:58:07,668 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@17b019e3 Moving to 4, 3
+2025-05-24T18:58:21,382 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7035a4f1 Moving to 2, 2
+2025-05-24T18:58:23,089 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@17b019e3 Moving to 4, 2
+2025-05-24T18:58:23,459 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@17b019e3 Moving to 4, 1
+2025-05-24T18:58:23,970 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@17b019e3 Moving to 4, 0
+2025-05-24T18:58:29,379 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@36de683e Moving to 5, 6
+2025-05-24T18:58:29,581 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@36de683e Moving to 5, 5
+2025-05-24T18:58:29,997 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@36de683e Moving to 5, 4
+2025-05-24T18:58:32,912 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@36de683e Moving to 4, 4
+2025-05-24T19:01:02,940 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@45f69c35 Moving to 2, 2
+2025-05-24T19:01:03,281 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@45f69c35 Moving to 2, 3
+2025-05-24T19:01:16,681 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":3,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"}],"activeTeam":"DARK","id":"de18a4c5-59a5-412d-bfa9-ff940fb0b034"}
+2025-05-24T19:01:16,681 [JavaFX Application Thread] INFO : id: de18a4c5-59a5-412d-bfa9-ff940fb0b034
+2025-05-24T19:01:16,681 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T19:04:22,238 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":3,"team":"LIGHT","row":2,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"}],"activeTeam":"DARK","id":"de18a4c5-59a5-412d-bfa9-ff940fb0b034"}
+2025-05-24T19:04:22,240 [JavaFX Application Thread] INFO : id: de18a4c5-59a5-412d-bfa9-ff940fb0b034
+2025-05-24T19:04:22,240 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T19:04:22,280 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T19:04:22,281 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T19:04:22,283 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T19:04:22,283 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T19:04:22,283 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T19:04:22,283 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T19:04:22,283 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T19:04:22,284 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T19:04:22,284 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T19:04:22,284 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T19:04:22,284 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,7
+2025-05-24T19:04:22,284 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T19:04:22,284 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T19:04:22,284 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T19:04:22,284 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T19:04:22,285 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T19:04:22,285 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 2,3
+2025-05-24T19:04:22,285 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T19:04:26,757 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@51ccdc62 Moving to 2, 6
+2025-05-24T19:04:27,178 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@51ccdc62 Moving to 2, 5
+2025-05-24T19:04:27,823 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@51ccdc62 Moving to 3, 5
+2025-05-24T19:04:30,159 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@21836c6 Moving to 2, 4
+2025-05-24T19:04:30,620 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@21836c6 Moving to 1, 4
+2025-05-24T19:04:30,938 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@21836c6 Moving to 0, 4
+2025-05-24T19:04:39,183 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":5,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":0,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"}],"activeTeam":"DARK","id":"de18a4c5-59a5-412d-bfa9-ff940fb0b034"}
+2025-05-24T19:04:39,184 [JavaFX Application Thread] INFO : id: de18a4c5-59a5-412d-bfa9-ff940fb0b034
+2025-05-24T19:04:39,184 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T19:04:39,184 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,5
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 0,4
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T19:04:39,185 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T19:04:39,186 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T19:04:39,186 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T19:04:39,186 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T19:04:39,186 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T19:04:44,949 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@268f4971 Moving to 3, 4
+2025-05-24T19:04:45,376 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@268f4971 Moving to 2, 4
+2025-05-24T19:07:03,395 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":5,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":0,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"}],"activeTeam":"DARK","id":"de18a4c5-59a5-412d-bfa9-ff940fb0b034"}
+2025-05-24T19:07:03,397 [JavaFX Application Thread] INFO : id: de18a4c5-59a5-412d-bfa9-ff940fb0b034
+2025-05-24T19:07:03,397 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T19:07:03,436 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T19:07:03,436 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T19:07:03,437 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T19:07:03,437 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T19:07:03,437 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T19:07:03,437 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T19:07:03,437 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,5
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 0,4
+2025-05-24T19:07:03,438 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T19:07:12,204 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2ec5486b Moving to 3, 4
+2025-05-24T19:07:12,536 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2ec5486b Moving to 3, 3
+2025-05-24T19:07:12,841 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@2ec5486b Moving to 3, 2
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":2,"team":"DARK","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":4,"team":"LIGHT","row":0,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"}],"activeTeam":"LIGHT","id":"de18a4c5-59a5-412d-bfa9-ff940fb0b034"}
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : id: de18a4c5-59a5-412d-bfa9-ff940fb0b034
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : Active team: LIGHT
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T19:07:25,613 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T19:07:25,614 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T19:07:25,614 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T19:07:25,614 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T19:07:25,614 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,2
+2025-05-24T19:07:25,614 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T19:07:25,614 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 0,4
+2025-05-24T19:07:25,614 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T19:07:25,614 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T19:07:25,614 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,1
+2025-05-24T19:07:25,615 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T19:07:25,615 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T19:07:28,440 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@160fc865 Moving to 1, 2
+2025-05-24T19:07:28,614 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@160fc865 Moving to 1, 3
+2025-05-24T19:07:28,762 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@160fc865 Moving to 1, 4
+2025-05-24T19:11:46,815 [JavaFX Application Thread] INFO : loading game from json: {"pawns":[{"column":1,"team":"LIGHT","row":5,"type":"KNIGHT"},{"column":2,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":7,"type":"KNIGHT"},{"column":7,"team":"DARK","row":8,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":8,"type":"ARCHER"},{"column":7,"team":"DARK","row":3,"type":"KNIGHT"},{"column":7,"team":"DARK","row":1,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":3,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":0,"type":"ARCHER"},{"column":1,"team":"LIGHT","row":4,"type":"KNIGHT"},{"column":1,"team":"LIGHT","row":6,"type":"KNIGHT"},{"column":7,"team":"DARK","row":5,"type":"KNIGHT"},{"column":7,"team":"DARK","row":7,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":1,"type":"KNIGHT"},{"column":7,"team":"DARK","row":6,"type":"KNIGHT"},{"column":4,"team":"LIGHT","row":0,"type":"KNIGHT"},{"column":7,"team":"DARK","row":4,"type":"KNIGHT"}],"activeTeam":"DARK","id":"de18a4c5-59a5-412d-bfa9-ff940fb0b034"}
+2025-05-24T19:11:46,816 [JavaFX Application Thread] INFO : id: de18a4c5-59a5-412d-bfa9-ff940fb0b034
+2025-05-24T19:11:46,816 [JavaFX Application Thread] INFO : Active team: DARK
+2025-05-24T19:11:46,855 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,1
+2025-05-24T19:11:46,855 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,2
+2025-05-24T19:11:46,856 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,7
+2025-05-24T19:11:46,856 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,1
+2025-05-24T19:11:46,856 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,7
+2025-05-24T19:11:46,856 [JavaFX Application Thread] INFO : Pawn: ARCHER at 8,1
+2025-05-24T19:11:46,856 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,7
+2025-05-24T19:11:46,856 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,7
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 3,1
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: ARCHER at 0,1
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,1
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,1
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 5,7
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 7,7
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 1,4
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 6,7
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 0,4
+2025-05-24T19:11:46,857 [JavaFX Application Thread] INFO : Pawn: KNIGHT at 4,7
+2025-05-24T19:11:49,554 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@647de747 Moving to 2, 7
+2025-05-24T19:11:49,936 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@647de747 Moving to 2, 6
+2025-05-24T19:11:50,151 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@647de747 Moving to 2, 5
+2025-05-24T20:50:54,767 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@fb67585 Moving to 0, 2
+2025-05-24T20:50:54,956 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@fb67585 Moving to 0, 3
+2025-05-24T20:50:55,120 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@fb67585 Moving to 0, 4
+2025-05-24T20:50:59,051 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@15823c0 Moving to 4, 0
+2025-05-24T20:51:01,617 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@69604dca Moving to 4, 6
+2025-05-24T20:51:02,460 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@69604dca Moving to 3, 6
+2025-05-24T20:51:05,314 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@29663505 Moving to 5, 2
+2025-05-24T20:51:05,467 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@29663505 Moving to 5, 3
+2025-05-24T20:51:05,624 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@29663505 Moving to 5, 4
+2025-05-24T20:51:09,038 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@29663505 Moving to 5, 5
+2025-05-24T20:51:09,306 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@29663505 Moving to 5, 6
+2025-05-24T20:51:09,978 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@29663505 Moving to 4, 6
+2025-05-24T20:51:13,751 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@29663505 Moving to 4, 7
+2025-05-24T20:51:13,950 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@29663505 Moving to 4, 8
+2025-05-24T20:51:20,459 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@74bec426 Moving to 8, 2
+2025-05-24T20:51:20,814 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@74bec426 Moving to 8, 3
+2025-05-24T20:51:21,086 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@74bec426 Moving to 8, 4
+2025-05-24T20:51:26,222 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@52ce97d3 Moving to 5, 1
+2025-05-24T20:51:26,416 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@52ce97d3 Moving to 4, 1
+2025-05-24T20:51:26,929 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@52ce97d3 Moving to 4, 2
+2025-05-24T20:51:30,885 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@52ce97d3 Moving to 4, 3
+2025-05-24T20:51:31,257 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@52ce97d3 Moving to 4, 4
+2026-05-23T12:03:50,724 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4336cfd8 Moving to 4, 0
+2026-05-23T12:03:54,628 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@6acdf15c Moving to 1, 6
+2026-05-23T12:03:54,819 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@6acdf15c Moving to 1, 5
+2026-05-23T12:03:59,516 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@2335a984 Moving to 8, 2
+2026-05-23T12:03:59,873 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@2335a984 Moving to 8, 3
+2026-05-23T12:04:00,267 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@2335a984 Moving to 8, 4
+2026-05-23T12:04:05,370 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@174cb323 Moving to 0, 2
+2026-05-23T12:04:05,599 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@174cb323 Moving to 0, 3
+2026-05-23T12:04:05,775 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Archer@174cb323 Moving to 0, 4
+2026-05-23T12:04:11,529 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4e21b5c9 Moving to 5, 6
+2026-05-23T12:04:11,699 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4e21b5c9 Moving to 5, 5
+2026-05-23T12:04:11,863 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@4e21b5c9 Moving to 5, 4
+2026-05-23T12:04:15,497 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7324f87b Moving to 3, 2
+2026-05-23T12:04:15,657 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7324f87b Moving to 3, 3
+2026-05-23T12:04:15,803 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7324f87b Moving to 3, 4
+2026-05-23T12:04:18,494 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@1038897 Moving to 3, 6
+2026-05-23T12:04:18,839 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@1038897 Moving to 3, 5
+2026-05-23T12:04:19,121 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@1038897 Moving to 3, 4
+2026-05-23T12:04:33,142 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7324f87b Moving to 4, 4
+2026-05-23T12:04:39,093 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@492dc9bb Moving to 4, 6
+2026-05-23T12:04:39,422 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@492dc9bb Moving to 4, 5
+2026-05-23T12:04:39,992 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@492dc9bb Moving to 5, 5
+2026-05-23T12:04:44,172 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f0b4012 Moving to 2, 2
+2026-05-23T12:04:44,599 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f0b4012 Moving to 2, 3
+2026-05-23T12:04:45,016 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f0b4012 Moving to 2, 4
+2026-05-23T12:04:51,795 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@356823fd Moving to 1, 7
+2026-05-23T12:04:53,785 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f0b4012 Moving to 3, 4
+2026-05-23T12:04:54,370 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f0b4012 Moving to 3, 5
+2026-05-23T12:04:54,522 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f0b4012 Moving to 3, 6
+2026-05-23T12:04:58,735 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@6acdf15c Moving to 1, 4
+2026-05-23T12:05:00,383 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f0b4012 Moving to 3, 7
+2026-05-23T12:05:00,745 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f0b4012 Moving to 3, 8
+2026-05-23T12:05:01,484 [JavaFX Application Thread] INFO : Pawn java1_2023_vyp0007.archon.Knight@7f0b4012 Moving to 4, 8

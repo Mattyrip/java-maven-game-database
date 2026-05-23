@@ -1,0 +1,57 @@
+2025-05-23 14:40:25.038151+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-23 14:41:29.563374+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-23 18:20:43.725250+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-23 19:19:36.989041+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-23 19:52:48.153121+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-23 22:20:05.127976+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-24 12:19:08.380867+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-24 12:31:32.345224+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-24 13:11:24.351806+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-24 13:14:59.558872+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-24 13:17:04.486569+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-24 13:17:26.638104+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PAWN" not found; SQL statement:
+insert into pawn (column,game_id,row,team,type,id) values (?,?,?,?,?,?) [42102-232]
+2025-05-24 13:28:42.862924+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table pawn (id uuid not null, column integer not null, [*]row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table pawn (id uuid not null, column integer not null, row integer not null, team enum ('DARK','LIGHT'), type enum ('ARCHER','KNIGHT'), game_id uuid, primary key (id)) [42001-232]
+2025-05-24 13:29:50.594825+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PAWN" not found; SQL statement:
+insert into pawn (column,game_id,row,team,type,id) values (?,?,?,?,?,?) [42102-232]
+2025-05-24 13:31:26.914143+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table pawn (\000d\000a        id uuid not null,\000d\000a        column integer not null,\000d\000a        [*]row integer not null,\000d\000a        team enum ('DARK','LIGHT'),\000d\000a        type enum ('ARCHER','KNIGHT'),\000d\000a        game_id uuid,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table pawn (
+        id uuid not null,
+        column integer not null,
+        row integer not null,
+        team enum ('DARK','LIGHT'),
+        type enum ('ARCHER','KNIGHT'),
+        game_id uuid,
+        primary key (id)
+    ) [42001-232]
+2025-05-24 13:31:47.239918+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PAWN" not found; SQL statement:
+insert into pawn (column,game_id,row,team,type,id) values (?,?,?,?,?,?) [42102-232]
